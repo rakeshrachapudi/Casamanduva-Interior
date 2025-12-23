@@ -1,0 +1,94 @@
+.whatsapp-button {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  background-color: #25D366;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.2);
+  z-index: 999;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.whatsapp-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(37, 211, 102, 0.4);
+}
+
+.whatsapp-menu {
+  position: fixed;
+  bottom: 100px;
+  right: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+  min-width: 250px;
+  z-index: 999;
+}
+
+.menu-title {
+  padding: 1rem;
+  background-color: #25D366;
+  color: white;
+  margin: 0;
+  font-weight: 600;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  padding: 1rem;
+  background: none;
+  border: none;
+  border-bottom: 1px solid #F0F0F0;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.95rem;
+  color: #2C2C2C;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-item:hover {
+  background-color: #F0F9FF;
+  color: #25D366;
+}
+
+.emoji {
+  font-size: 1.2rem;
+}
+
+@media (max-width: 768px) {
+  .whatsapp-button {
+    bottom: 20px;
+    right: 20px;
+    width: 55px;
+    height: 55px;
+  }
+
+  .whatsapp-menu {
+    bottom: 85px;
+    right: 20px;
+    min-width: 220px;
+  }
+
+  .menu-item {
+    font-size: 0.9rem;
+    padding: 0.8rem;
+  }
+}
